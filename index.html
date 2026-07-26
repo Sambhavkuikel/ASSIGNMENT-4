@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sambhav Kuikel - Portfolio</title>
+    <meta name="description" content="Portfolio of Sambhav Kuikel, a web developer and designer.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sambhav Kuikel</h1>
+        <p>Welcome to my personal portfolio.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="profile-section">
+            <div class="profile-card">
+                <div class="profile-image">
+                    <img src="image.jpeg" alt="Sambhav Kuikel">
+                </div>
+                <div class="profile-content" id="about">
+                    <h1>About Me</h1>
+                    <p>I am a developer and designer passionate about building web experiences. I enjoy creating clean visuals and responsive interfaces that feel polished and easy to use.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h1>My Skills</h1>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h1>Projects</h1>
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>my first project.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p> my second project.</p>
+            </div>
+        </section>
+
+        <!-- NEW GALLERY SECTION -->
+        <section id="gallery">
+            <h1>My Gallery</h1>
+            <div class="slider-container">
+                <div class="slider-track" id="sliderTrack">
+                    <!-- Assets passed perfectly using your provided images -->
+                    <div class="slide"><img src="p1.jpg" alt="Guitar on the beach at sunset"></div>
+                    <div class="slide"><img src="p2.jpg" alt="Tree under a starry night sky"></div>
+                    <div class="slide"><img src="p3.jpg" alt="Snowy mountain peak at sunset"></div>
+                </div>
+                
+                <!-- Navigation Arrows -->
+                <button class="slider-btn prev" id="prevBtn" aria-label="Previous image">&#10094;</button>
+                <button class="slider-btn next" id="nextBtn" aria-label="Next image">&#10095;</button>
+                
+                <!-- Dynamic Indicator Dots Container -->
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h1>Contact Me</h1>
+            <p>Email: kuikelsambhav123@gmail.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sambhav Kuikel</p>
+    </footer>
+
+    <!--  custom slider library -->
+    <script src="slider.js"></script>
+</body>
+</html>
